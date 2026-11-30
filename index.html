@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AMAN MODS VIP</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head>
+<body><main class="card"><div class="brand">AMAN MODS VIP</div><p class="sub">24 घंटे की access key</p>
+{% if new_key %}<section class="result"><b>तुम्हारी नई Key</b><code>{{ new_key }}</code><small>Expiry: {{ expiry }}</small><p>इस key को सुरक्षित रखो। दोबारा पूरा key नहीं दिखेगा।</p></section>{% endif %}
+<form method="post" action="/generate"><button type="submit">Generate 24-Hour Key</button></form>
+<p class="note">हर key बनने के समय से 24 घंटे तक valid रहती है।</p>
+<a class="admin-link" href="/admin/login">Admin Login</a></main></body></html>
